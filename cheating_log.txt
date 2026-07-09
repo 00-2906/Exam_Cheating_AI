@@ -1,0 +1,151 @@
+
+
+================================================================================
+TIMESTAMP: 2026-06-01 22:19:28
+RISK: DANGER
+FLAGGED: True
+CONFIDENCE: 100.0%
+================================================================================
+  [DANGER] HEAD_PITCH: Head down 24.0° — looking at notes!
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (19.4°).
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.11)
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (25.62s).
+  [DANGER] HEAD_PITCH: Head down 20.1° — looking at notes!
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.10)
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (35.67s).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (18.4°).
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.08)
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (46.18s).
+  [DANGER] HEAD_PITCH: Head down 22.3° — looking at notes!
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (56.25s).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (17.8°).
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.09)
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (66.31s).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (19.5°).
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.12)
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (76.33s).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (19.8°).
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (86.39s).
+  [CAUTIOUS] HEAD_MOVEMENT: Head turn detected (1 turn(s)).
+  [DANGER] HEAD_PITCH: Head down 20.5° — looking at notes!
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (96.43s).
+  [CAUTIOUS] HEAD_MOVEMENT: Repeated head turning (4 turns).
+  [DANGER] HEAD_PITCH: Head down 34.4° — looking at notes!
+  [DANGER] GAZE_DIRECTION: Gaze away from screen! (0.23)
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (106.51s).
+  [CAUTIOUS] HEAD_MOVEMENT: Repeated head turning (5 turns).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (17.2°).
+  [CAUTIOUS] KEYBOARD_IDLE: Extended idle (116.62s).
+  [DANGER] HEAD_PITCH: Head down 22.1° — looking at notes!
+  [DANGER] KEYBOARD_IDLE: Very long idle (126.63s).
+  [DANGER] HEAD_PITCH: Head down 23.2° — looking at notes!
+  [CAUTIOUS] TAB_SWITCHING: Tab switch detected.
+  [DANGER] HEAD_MOVEMENT: Excessive head turning (6 turns).
+  [DANGER] HEAD_PITCH: Head down 24.3° — looking at notes!
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (28.46s).
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (38.5s).
+  [DANGER] HEAD_PITCH: Head down 20.2° — looking at notes!
+  [DANGER] HEAD_PITCH: Head down 22.7° — looking at notes!
+  [DANGER] HEAD_MOVEMENT: Excessive head turning (7 turns).
+  [DANGER] TAB_SWITCHING: Repeated tab switching (28x).
+  [DANGER] HEAD_PITCH: Head down 28.4° — looking at notes!
+  [DANGER] HEAD_MOVEMENT: Excessive head turning (9 turns).
+  [DANGER] HEAD_PITCH: Head down 20.8° — looking at notes!
+  [CAUTIOUS] GAZE_TRACKING: Brief gaze away (4.42s).
+  [CAUTIOUS] GAZE_DIRECTION: Gaze shifted to side (0.14)
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (26.32s).
+  [DANGER] HEAD_PITCH: Head down 20.0° — looking at notes!
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (36.33s).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (17.3°).
+  [DANGER] HEAD_MOVEMENT: Excessive head turning (10 turns).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (16.7°).
+  [DANGER] MULTIPLE_FACES: Multiple people detected in frame!
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (16.6°).
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (20.4s).
+  [DANGER] HEAD_MOVEMENT: Excessive head turning (11 turns).
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (18.0°).
+  [CAUTIOUS] GAZE_TRACKING: Brief gaze away (4.54s).
+  [CAUTIOUS] KEYBOARD_IDLE: Keyboard idle (30.44s).
+  [DANGER] HEAD_PITCH: Head down 21.6° — looking at notes!
+  [CAUTIOUS] HEAD_PITCH: Suspicious head pitch (14.8°).
+
+FEATURES:
+  head_turns: 11
+  gaze_off_screen_sec: 4.54
+  tab_switch_count: 28
+  window_focus_loss: 0
+  keyboard_idle_sec: 126.63
+  copy_paste_events: 0
+  phone_detected: 0
+  multiple_faces: 1
+
+CAMERA STATS:
+  avg_yaw: 0.29
+  max_yaw: 86.77
+  avg_pitch: -19.21
+  max_pitch: 83.46
+  avg_roll: 0.26
+  max_roll: 39.49
+  head_turn_count: 11
+  gaze_off_count: 52
+  faces_detected: 1
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-06-02 22:15:51
+RISK: SAFE
+FLAGGED: False
+CONFIDENCE: 0.0%
+================================================================================
+
+FEATURES:
+  head_turns: 0
+  gaze_off_screen_sec: 0.0
+  tab_switch_count: 0
+  window_focus_loss: 0
+  keyboard_idle_sec: 0.0
+  copy_paste_events: 0
+  phone_detected: 0
+  multiple_faces: 0
+
+CAMERA STATS:
+  avg_yaw: 0.09
+  max_yaw: 20.96
+  avg_pitch: -19.42
+  max_pitch: 61.13
+  avg_roll: -0.88
+  max_roll: 37.74
+  head_turn_count: 3
+  gaze_off_count: 14
+  faces_detected: 1
+================================================================================
+
+================================================================================
+TIMESTAMP: 2026-06-02 22:31:31
+RISK: SAFE
+FLAGGED: False
+CONFIDENCE: 0.0%
+================================================================================
+
+FEATURES:
+  head_turns: 0
+  gaze_off_screen_sec: 0.0
+  tab_switch_count: 0
+  window_focus_loss: 0
+  keyboard_idle_sec: 0.0
+  copy_paste_events: 0
+  phone_detected: 0
+  multiple_faces: 0
+
+CAMERA STATS:
+  avg_yaw: 0.0
+  max_yaw: 0.0
+  avg_pitch: -21.17
+  max_pitch: 44.04
+  avg_roll: 0.02
+  max_roll: 14.99
+  head_turn_count: 0
+  gaze_off_count: 6
+  faces_detected: 1
+================================================================================

@@ -1,0 +1,1 @@
+Set-Content -Path ".streamlit\config.toml" -Value "[ui]`nhideSidebarNav = true" -Encoding UTF8

@@ -1,0 +1,67 @@
+{
+  "best_model": "GradientBoosting",
+  "training_timestamp": "2026-06-03T12:05:46.290439",
+  "train_size": 5884,
+  "test_size": 1471,
+  "threshold": 0.45,
+  "feature_count": 8,
+  "features": [
+    "head_turns",
+    "gaze_off_screen_sec",
+    "tab_switch_count",
+    "window_focus_loss",
+    "keyboard_idle_sec",
+    "copy_paste_events",
+    "phone_detected",
+    "multiple_faces"
+  ],
+  "all_models": {
+    "RandomForest": {
+      "accuracy": 0.849762066621346,
+      "precision": 0.8382749326145552,
+      "recall": 0.8603042876901799,
+      "f1": 0.8491467576791809,
+      "roc_auc": 0.9372517584929105,
+      "threshold": 0.45
+    },
+    "GradientBoosting": {
+      "accuracy": 0.8721957851801495,
+      "precision": 0.8794326241134752,
+      "recall": 0.8575380359612724,
+      "f1": 0.8683473389355743,
+      "roc_auc": 0.9446296625024962,
+      "threshold": 0.45
+    },
+    "AdaBoost": {
+      "accuracy": 0.6974847042828008,
+      "precision": 0.6219298245614036,
+      "recall": 0.9806362378976486,
+      "f1": 0.7611379495437467,
+      "roc_auc": 0.9055877915104178,
+      "threshold": 0.45
+    },
+    "LogisticRegression": {
+      "accuracy": 0.7892590074779062,
+      "precision": 0.771353482260184,
+      "recall": 0.8118948824343015,
+      "f1": 0.7911051212938005,
+      "roc_auc": 0.8753217431823729,
+      "threshold": 0.45
+    },
+    "SVM": {
+      "accuracy": 0.8687967369136642,
+      "precision": 0.8660220994475138,
+      "recall": 0.8672199170124482,
+      "f1": 0.866620594333103,
+      "roc_auc": 0.9374496120590823,
+      "threshold": 0.45
+    }
+  },
+  "best_model_metrics": {
+    "accuracy": 0.8810333106730116,
+    "precision": 0.8881019830028328,
+    "recall": 0.8672199170124482,
+    "f1": 0.8775367389783065,
+    "roc_auc": 0.9453933402859445
+  }
+}
