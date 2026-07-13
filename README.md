@@ -28,7 +28,7 @@ Exam Cheating AI is a classification-based machine learning project developed to
 - Pandas
 - NumPy
 - Scikit-learn
-- Jupyter Notebook / Google Colab
+- VS Code
 
 ---
 
@@ -46,12 +46,6 @@ Exam Cheating AI is a classification-based machine learning project developed to
 
 ---
 
-## 📊 Model Performance
-
-| Model | Accuracy |
-|-------|---------:|
-| Random Forest Classifier | **91.70%** |
-
 ### Evaluation Metrics
 
 - Accuracy
@@ -59,34 +53,6 @@ Exam Cheating AI is a classification-based machine learning project developed to
 - Recall
 - F1 Score
 - Confusion Matrix
-
----
-
-## 🚀 Getting Started
-
-### Clone the repository
-
-```bash
-git clone https://github.com/yourusername/Exam-Cheating-AI.git
-```
-
-### Navigate to the project
-
-```bash
-cd Exam-Cheating-AI
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the notebook
-
-```bash
-jupyter notebook
-```
 
 ---
 
